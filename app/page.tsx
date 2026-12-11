@@ -1,4 +1,3 @@
-import Menu from "@/components/menu";
 import TombolTema from "@/components/tombol-tema";
 import Penghitung from "@/components/penghitung";
 import Jam from "@/components/jam";
@@ -8,10 +7,10 @@ export default function Home() {
     <main className="mx-auto w-full max-w-2xl p-6 space-y-8">
       <section>
         <h1 className="text-2xl font-bold">Beranda</h1>
-        <p className="mt-2 text-sm text-gray-500">Halaman utama — tempat belajar Next.js.</p>
+        <p className="mt-3 text-sm text-gray-900">Halaman utama — tempat belajar Next.js.</p>
       </section>
 
-      <section className="space-y-4">
+      <section className="space-y-3">
         <Penghitung />
         <Jam />
       </section>
@@ -22,7 +21,6 @@ export default function Home() {
           Tombol ini membaca tema dari Context dan dapat mengubahnya.
         </p>
         <TombolTema />
-        <Menu />
       </section>
     </main>
   );
